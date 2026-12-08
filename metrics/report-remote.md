@@ -1,20 +1,20 @@
 # Métricas em ambiente real (produção)
 
-_Gerado em 2026-12-01T01:10:39.757Z — mediana de 3 execuções_
+_Gerado em 2026-12-08T01:21:52.206Z — mediana de 3 execuções_
 
 - Monólito: https://monolith-two-delta.vercel.app
 - Microfrontends: https://shell-gamma-six.vercel.app
 
 | Métrica | Monólito | Microfrontends |
 |---|---:|---:|
-| performanceScore | 87 | 62 |
-| first-contentful-paint | 1133 ms | 1156 ms |
-| largest-contentful-paint | 2141 ms | 2955 ms |
+| performanceScore | 90 | 63 |
+| first-contentful-paint | 1071 ms | 1162 ms |
+| largest-contentful-paint | 1823 ms | 2584 ms |
 | total-blocking-time | 0 ms | 0 ms |
 | cumulative-layout-shift | 0 | 0.39 |
-| speed-index | 1133 ms | 1303 ms |
-| interactive | 2141 ms | 2955 ms |
-| total-byte-weight | 634.5 KB | 666.7 KB |
+| speed-index | 1071 ms | 1162 ms |
+| interactive | 1823 ms | 2584 ms |
+| total-byte-weight | 634.8 KB | 667.0 KB |
 
 ## Notas
 
